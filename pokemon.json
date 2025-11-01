@@ -1,0 +1,8 @@
+{
+  "1": { "id": 1, "name": "Bulbasaur", "type": "Grass/Poison", "evolution": "Ivysaur", "rarity": "Common", "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png" },
+  "4": { "id": 4, "name": "Charmander", "type": "Fire", "evolution": "Charmeleon", "rarity": "Uncommon", "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png" },
+  "7": { "id": 7, "name": "Squirtle", "type": "Water", "evolution": "Wartortle", "rarity": "Uncommon", "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png" },
+  "25": { "id": 25, "name": "Pikachu", "type": "Electric", "evolution": "Raichu", "rarity": "Rare", "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png" },
+  "133": { "id": 133, "name": "Eevee", "type": "Normal", "evolution": "Multiple", "rarity": "Rare", "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/133.png" },
+  "150": { "id": 150, "name": "Mewtwo", "type": "Psychic", "evolution": "None", "rarity": "Legendary", "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/150.png" }
+}
